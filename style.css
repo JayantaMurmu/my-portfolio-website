@@ -1,0 +1,294 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    color: white;
+    text-decoration: none;
+}
+
+/* this is our body  */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #090b12;
+    font-family: "DM Sans", sans-serif;
+    width: 100vw;
+    height: auto;
+    padding: 0 100px;
+    gap: 60px;
+    overflow-x: hidden;
+}
+
+/* this is the header section styling  */
+.section-one {
+    width: 100%;
+    height: 70px;
+    background-color: #090b12;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgb(255 255 255 / 9%);
+}
+
+/* this is the logo inside the header section  */
+.section-one .section-one-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #9b8cff;
+    padding: 8px;
+    border-radius: 7px;
+    font-size: 18px;
+}
+
+/* this is the navigate option inside the header  */
+.section-one .section-one-opotion {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    font-size: 13px;
+}
+
+.section-one .section-one-opotion a {
+    color: #9ba4b8;
+}
+
+/* this is the contact part inside the header  */
+.section-one .section-one-contact {
+    display: flex;
+    gap: 20px;
+}
+
+.section-one-contact .theme {
+    padding: 10px;
+    border: 1px solid rgb(255 255 255 / 9%);
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.section-one-contact button {
+    padding: 9px 18px;
+    font-size: 16px;
+    border-radius: 7px;
+    border: 1px solid rgb(255 255 255 / 9%);
+    background-color: transparent;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* this is the hero section styling */
+.section-two {
+    width: 100%;
+    padding: 50px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+    padding: 0 50px;
+}
+
+/* this is the left part of the hero section  */
+.section-two .section-two-left {
+    width: 50%;
+    height: 100%;
+    background-color: #090b12;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.section-two-left .active-status {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    font-size: 12px;
+    color: #9ba4b8;
+    padding: 8px;
+    border-radius: 10px;
+    border: 1px solid rgb(255 255 255 / 9%);
+    font: bold 10px "Space Grotesk";
+    letter-spacing: 1.7px;
+}
+
+.section-two-left .hero-h5 {
+    font-size: 20px;
+    color: #9ba4b8;
+}
+
+.section-two-left .hero-name {
+    font: 700 clamp(78px, 10vw, 132px) / 1.08 "sans-serif";
+}
+
+.section-two-left .hero-h3 {
+    font-size: 40px;
+}
+
+.section-two-left .hero-h3 span {
+    background-image: linear-gradient(to right, #5a7bf5, #9d69f6);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+.section-two-left .hero-p {
+    font-size: 18px;
+    color: #9ba4b8;
+    width: 80%;
+    margin-top: 20px;
+    line-height: 28px;
+    word-spacing: 6px;
+}
+
+.section-two-left .explore-about-btn {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 20px;
+    padding: 30px 0px;
+}
+
+.explore-about-btn .explore-btn {
+    padding: 10px 20px;
+    border-radius: 7px;
+    border: 1px solid rgb(255 255 255 / 9%);
+    cursor: pointer;
+    background-image: linear-gradient(to right, #5a7bf5, #9d69f6);
+}
+
+.explore-about-btn .about-btn {
+    padding: 10px 20px;
+    border-radius: 7px;
+    border: 1px solid rgb(255 255 255 / 9%);
+    cursor: pointer;
+    box-shadow: 0 16px 16px rgba(0, 0, 0, 0.08);
+    ;
+}
+
+.section-two-left .find-me-there {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 20px;
+    padding: 30px 0px;
+}
+
+.section-two-left .find-me-there p {
+    font-size: 10px;
+    color: #9ba4b8;
+}
+
+.section-two-left .find-me-there a {
+    font-size: 13px;
+    /* color: #9ba4b8; */
+}
+.section-two-left .scroll {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 10px;
+    cursor: pointer;
+    color: #9ba4b8;
+}
+.section-two-left .scroll s{
+    width: 50px;
+    border: 1px solid #911bb7d9;
+}
+/* this is the right part of the hero section   */
+.section-two .section-two-right {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+    flex-direction: column;
+    position: relative;
+}
+
+.section-two-right .my-image-box {
+    width: 64%;
+    height: 100%;
+    object-fit: cover;
+    background-color: #343258;
+    background: linear-gradient(145deg, #9a86ff55, #54cddd20);
+    box-shadow: 0 25px 100px #5f55bd26;
+    border-radius: 257px 257px 10px 10px;
+    padding: 10px;
+}
+
+.section-two-right .my-image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 257px 257px 10px 10px;
+}
+
+/* this is the small cards in teh section tow right part */
+.section-two-right .my-project-cards-one {
+    position: absolute;
+    bottom: 109px;
+    left: 0px;
+    padding: 10px;
+    background-color: #111521;
+    border: 1px solid rgb(255 255 255 / 9%);
+    box-shadow: 0 15px 45px #0002;
+    border-radius: 9px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 230px;
+    height: 60px;
+    padding: 0px 42px 1px 0px;
+}
+
+.my-project-cards-one :nth-child(1) {
+    font-size: 9px;
+    color: #9ba4b8;
+}
+
+.section-two-right .my-project-cards-two {
+    position: absolute;
+    top: 61px;
+    left: 356px;
+    position: absolute;
+    bottom: 109px;
+    padding: 10px;
+    background-color: #111521;
+    border: 1px solid rgb(255 255 255 / 9%);
+    box-shadow: 0 15px 45px #0002;
+    border-radius: 9px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 230px;
+    height: 60px;
+    padding: 0px 42px 1px 0px;
+}
+
+.my-project-cards-two :nth-child(1) {
+    font-size: 9px;
+    color: #9ba4b8;
+}
+
+.section-two-right p {
+    font-size: 10px;
+    position: absolute;
+    right: 19px;
+    bottom: 30px;
+    color: #9ba4b8;
+}
