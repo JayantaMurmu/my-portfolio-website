@@ -17,7 +17,7 @@ body {
     width: 100vw;
     height: auto;
     padding: 0 100px;
-    gap: 60px;
+    gap: 70px;
     overflow-x: hidden;
 }
 
@@ -193,6 +193,7 @@ body {
     font-size: 13px;
     /* color: #9ba4b8; */
 }
+
 .section-two-left .scroll {
     display: flex;
     align-items: center;
@@ -202,10 +203,12 @@ body {
     cursor: pointer;
     color: #9ba4b8;
 }
-.section-two-left .scroll s{
+
+.section-two-left .scroll s {
     width: 50px;
     border: 1px solid #911bb7d9;
 }
+
 /* this is the right part of the hero section   */
 .section-two .section-two-right {
     width: 50%;
@@ -290,5 +293,116 @@ body {
     position: absolute;
     right: 19px;
     bottom: 30px;
+    color: #9ba4b8;
+}
+
+/* this is the section three styling  */
+.section-three {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 50px;
+}
+
+/* this is the section three left box styling  */
+.section-three .section-three-left {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 20px;
+}
+
+.section-three-left-p {
+    font: 600 10px "Space Grotesk";
+    color: #9b8cff;
+}
+
+.about-contain-span-box {
+    display: flex;
+    flex-direction: column;
+    font-size: 58px;
+
+}
+
+.about-contain-span-box :last-child {
+    color: #9ba4b8;
+}
+
+.section-three-left .section-three-box {
+    height: 230px;
+    width: 70%;
+    background-color: #111521;
+    border: 1px solid rgb(255 255 255 / 9%);
+    border-radius: 12px;
+    padding: 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    line-height: 30px;
+    font-size: 23px;
+    font-family: monospace;
+}
+
+.section-three-box :first-child {
+    color: #9d8dfb;
+    font-family: ui-rounded;
+}
+
+.section-three-box :last-child {
+    color: #9ba4b8;
+    font-family: ui-rounded;
+    font-size: 15px;
+}
+
+/* this is the section three right part  */
+.section-three .section-three-right {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    padding: 97px 0px 0px 0px;
+}
+
+.upper-box-p {
+    text-align: end;
+    font-size: 14px;
+}
+
+.upper-box-p p {
+    color: #9ba4b8;
+}
+
+.lower-box-p {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.lower-box-p p {
+    font-size: 14px;
+    color: #9ba4b8;
+}
+
+.number-box {
+    padding: 20px;
+    border-top: 1px solid rgb(255 255 255 / 9%);
+    display: flex;
+    gap: 85px;
+}
+
+.number-box span {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.number-box span p {
+    font-size: 9px;
     color: #9ba4b8;
 }
