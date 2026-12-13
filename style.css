@@ -406,3 +406,109 @@ body {
     font-size: 9px;
     color: #9ba4b8;
 }
+
+/* this is the section four styling */
+.section-four {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    padding: 50px;
+}
+
+.section-four .section-four-upper {
+    width: 100%;
+    justify-content: space-between;
+    display: flex;
+}
+
+.four-upper-box-p {
+    font-size: 14px;
+    color: #9ba4b8;
+    padding: 45px 0px 0px 0px;
+}
+
+.section-four .section-four-lower {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+/* this is the cards  */
+.technology-cord {
+    width: 455px;
+    height: 192px;
+    background-color: #111520;
+    border-radius: 12px;
+    border: 1px solid rgb(255 255 255 / 9%);
+    transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1),
+        box-shadow 0.3s cubic-bezier(0.25, 0.8, 0.25, 1),
+        background-color 0.3s ease;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-self: flex-start;
+    gap: 12px;
+}
+
+.technology-cord:hover {
+    transform: translateY(-6px) scale(1.02);
+    border: 1px solid #a38eff70;
+}
+
+.technology-cord .card-logo {
+    padding-bottom: 10px;
+}
+
+.technology-cord .card-logo span {
+    padding: 10px;
+    border: 1px solid #6762be;
+    border-radius: 10px;
+    background-color: #343258;
+}
+
+.technology-cord :nth-child(3) {
+    font-size: 13px;
+    color: #9ba4b8;
+}
+
+.technology-cord :nth-child(4) {
+    font-size: 9px;
+    color: #9ba4b8;
+    font-weight: bold;
+    color: #9b8cff;
+}
+
+.technology-cord .logo1 span {
+    background-color: #151b29;
+    color: #9b8cff;
+    border: none;
+    font-weight: bolder;
+    padding: 10px 15px;
+}
+
+.technology-cord .logo2 span {
+    background-color: #151b29;
+    color: #63d7e8;
+    border: none;
+    font-weight: bolder;
+    padding: 10px 12px;
+}
+
+.technology-cord .logo3 span {
+    background-color: #f0d96b;
+    color: black;
+    border: none;
+    font-weight: bolder;
+}
+
+.technology-cord .logo4 span {
+    background-color: #151b29;
+    color: #63d7e8;
+    border: none;
+    font-weight: bolder;
+    padding: 10px 12px;
+}
