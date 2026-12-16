@@ -1,0 +1,15 @@
+@media screen and (max-width:1480px) {
+    .section-two-right {
+        background-color: red;
+    }
+
+    .section-two-right .my-project-cards-two {
+        position: absolute;
+        top: 61px;
+        left: 293px;
+    }
+
+    .section-two-right .my-image-box {
+        width: 66%;
+    }
+}
